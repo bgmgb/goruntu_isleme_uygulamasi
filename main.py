@@ -64,9 +64,9 @@ class GoruntuUygulamasi(QWidget):
            img = cv2.imread(dosya_yolu)  #opencv ile resmi oku
            #resim basarıyla okundu mu
            if img is None:
-               QMessageBox.warning(self, "HATA","Önce resim seçiniz!")
+               QMessageBox.warning(self, "HATA","Resim Okunamadı!")
                return
-           self.original_img= img #orijinele her yerden erişebilelim diye ve yol kesinleştikten sonra orijinale atadık
+           self.original_img= img #orijinale her yerden erişebilelim diye ve yol kesinleştikten sonra orijinale atadık
            self.sonuc_img = img
            self.resim_goster(img, self.img1_lbl)
            self.resim_goster(img, self.img2_lbl)
